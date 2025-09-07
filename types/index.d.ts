@@ -7,6 +7,7 @@ interface Resume {
     feedback: Feedback;
 }
 
+
 interface Feedback {
     overallScore: number;
     ATS: {
